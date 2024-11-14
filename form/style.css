@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(255, 237, 237);
+}
+.c1{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+}
+.form-control{
+    border: none !important;
+    background-color: #FFEDED;
+    border-bottom: 2px solid rgb(227, 33, 33) !important; 
+    border-radius: 0% !important;
+}
+.form-control:focus{
+    background-color: #FFEDED;
+    border: none ;
+    border-bottom: 2px solid rgb(227, 33, 33) !important;
+    box-shadow: none !important;
+}
+.form-control::placeholder{
+    color: red !important;
+    font-size: small;
+    font-weight: 600;
+}
+.form-control:focus::placeholder{
+    color: #000 !important;
+    
+   
+
+}

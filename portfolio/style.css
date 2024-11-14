@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+
+body{
+    background-color: rgb(233, 220, 220) !important;
+}
+
+@import url("https://fonts.googleapis.com/css?family=Titillium+Web");
+* {
+  font-family: "Titillium Web", sans-serif;
+}
+body {
+  height: 100vh;
+}
+.navbar .navbar-brand {
+  font-size: 30px;
+}
+.navbar .nav-item {
+  padding: 10px 20px;
+}
+.navbar .nav-link {
+  font-size: 20px;
+  margin-left: 10px;
+}
+.fa-bars {
+  color: #5918df;
+  font-size: 30px;
+}
+.nav_color{
+    background-color: rgb(16, 16, 16) !important;
+}
+.vasanth_color{
+    color: floralwhite !important;
+    font-size: 22px !important;
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    letter-spacing: 2px;
+    font-weight: 600;
+
+}
+.vasanth_span{
+    color: #5918df;
+    font-weight: 600;
+
+}
+.menu_color{
+    color: aliceblue !important;
+}
+.menu_span{
+    color: red;
+    /* font-weight: 600; */
+}
+.navbar-toggler:focus{
+ border: 2px solid #5918df;
+}
+
+/* .hhun{
+  height: 100vh;
+} */
+.kumar{
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+@media (min-width: 1200px) {
+    .container {
+      max-width: 1340px;
+    }
+  }
+/* =================================================nav end ==============================*/
+.first_container{
+    background-color: rgb(246, 148, 20);
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+  }
+  
+  .tit_le{
+    font-weight: 500;
+  }
+  .icon_row{
+    justify-content: space-evenly !important;
+  }
+  .c6::first-letter{
+    font-size: xx-large;
+  }
+  
+  .container p {
+    font-size: 3rem;
+    padding: 0.5rem;
+    font-weight: bold;
+    letter-spacing: 0.1rem;
+    text-align: center;
+    overflow: hidden;
+  }
+  .container p span.typed-text {
+    font-weight: normal;
+    color: #dd7732;
+  }
+  .container p span.cursor {
+    display: inline-block;
+    background-color: #ccc;
+    margin-left: 0.1rem;
+    width: 3px;
+    animation: blink 1s infinite;
+  }
+  .container p span.cursor.typing {
+    animation: none;
+  }
+  @keyframes blink {
+    0%  { background-color: #ccc; }
+    49% { background-color: #ccc; }
+    50% { background-color: transparent; }
+    99% { background-color: transparent; }
+    100%  { background-color: #ccc; }
+  }
+  
+  /* .cen_ter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  } */
+  
+  /* ============================= typing end =================*/
+
+
+
+
+  .menu_color {
+  
+    color: aliceblue !important;
+  
+    text-decoration: none; 
+  }
+  
+  .menu_color.active {
+    text-decoration: underline; 
+    
+  }
+  
+  /* new */
+
+  .bg_dark{
+    background-color: #000;
+  }
+  body {
+    position: relative;
+  }
+  .navbar-nav a.active {
+    text-decoration: underline;
+  }
