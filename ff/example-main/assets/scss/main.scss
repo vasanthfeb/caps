@@ -1,0 +1,92 @@
+//abstracts
+@use "./abstracts/variable" as *;
+
+//components
+@use "./components/buttons" as *;
+@use "./components/carousel" as *;
+@use "./components/heading" as *;
+//layout
+@use "./layout/contactLayout" as *;
+@use "./layout/footer" as *;
+@use "./layout/media" as *;
+@use "./layout/navbar" as *;
+@use "./layout/services" as *;
+@use "./layout/works" as *;
+@use "./layout/newsletter" as *;
+
+//pages
+@use "./pages/about" as *;
+@use "./pages/learning" as *;
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $primary_font;
+  overflow-x: hidden;
+  color: #fff;
+  padding: 0;
+  margin: 0;
+  background: #0e0d17;
+  &::after {
+    content: "";
+    z-index: -99999;
+    position: absolute;
+    width: 1109px;
+    height: 1062px;
+    border-radius: 50%;
+    filter: blur(8px);
+    -webkit-filter: blur(50px);
+    left: -5%;
+    top: 0;
+    background: #069697;
+    background: linear-gradient(
+      227deg,
+      rgba(6, 150, 151, 14%) 3%,
+      rgba(174, 99, 71, 9%) 51%,
+      rgba(255, 0, 55, 15%) 97%
+    );
+  }
+}
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: none;
+}
+
+a,
+li a {
+  text-decoration: none !important;
+  color: unset;
+}
+
+a:hover {
+  color: unset;
+}
+
+p {
+  margin: 0 !important;
+}
+
+.title2 {
+  font-family: $title_font2;
+}
+
+.margin-top {
+  margin-top: 80px !important;
+}
+
+.header_container {
+  position: relative;
+}
+.error {
+  color: red !important;
+  font-size: 12px !important;
+}
+.primary-color {
+  color: $ctg_primary_color;
+}

@@ -1,0 +1,13 @@
+@use "../abstracts/variable" as *;
+
+.clickToGainBtn {
+  background: $ctg_primary_color;
+  border: 2px solid $ctg_primary_color;
+  color: #fff;
+  transition: 0.2s linear;
+
+  &:hover {
+    background: transparent;
+    border: 2px solid $ctg_primary_color;
+  }
+}

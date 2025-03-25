@@ -1,0 +1,200 @@
+@use "../abstracts/variable" as *;
+
+.servicesBox1 {
+  .servicesBoxImg {
+    & img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-top-left-radius: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+  }
+}
+.servicesBox2 {
+  .servicesBoxImg {
+    & img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-top-right-radius: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+  }
+}
+.servicesBox3 {
+  .servicesBoxImg {
+    & img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-bottom-left-radius: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+  }
+}
+.servicesBox4 {
+  .servicesBoxImg {
+    & img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-bottom-right-radius: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+  }
+}
+
+.servicesBox1,
+.servicesBox2,
+.servicesBox3,
+.servicesBox4 {
+  box-shadow: $box_shadow;
+  background-color: #161523;
+  position: relative;
+  border: 1px solid rgba($color: #000000, $alpha: 0.085);
+  z-index: 0;
+}
+//1
+.servicesBox1::after {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  background-color: $ctg_primary_color;
+  -webkit-transform: scale(0);
+  transform: scale(0);
+  -webkit-transform-origin: right bottom;
+  transform-origin: right bottom;
+
+  z-index: -2;
+  content: "";
+  -webkit-transition: all 0.3s linear;
+  transition: all 0.3s linear;
+}
+
+//2
+.servicesBox2::after {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  background-color: $ctg_primary_color;
+  -webkit-transform: scale(0);
+  transform: scale(0);
+  -webkit-transform-origin: left bottom;
+  transform-origin: left bottom;
+
+  z-index: -2;
+  content: "";
+  -webkit-transition: all 0.3s linear;
+  transition: all 0.3s linear;
+}
+
+//3
+.servicesBox3::after {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  background-color: $ctg_primary_color;
+  -webkit-transform: scale(0);
+  transform: scale(0);
+  -webkit-transform-origin: right top;
+  transform-origin: right top;
+
+  z-index: -2;
+  content: "";
+  -webkit-transition: all 0.3s linear;
+  transition: all 0.3s linear;
+}
+
+//4
+.servicesBox4::after {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  background-color: $ctg_primary_color;
+  -webkit-transform: scale(0);
+  transform: scale(0);
+  -webkit-transform-origin: left top;
+  transform-origin: left top;
+  z-index: -2;
+  content: "";
+  -webkit-transition: all 0.3s linear;
+  transition: all 0.3s linear;
+}
+.servicesBox1:hover::after,
+.servicesBox2:hover::after,
+.servicesBox3:hover::after,
+.servicesBox4:hover::after {
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
+.servicesBox1:hover h3,
+.servicesBox1:hover p,
+.servicesBox2:hover h3,
+.servicesBox2:hover p,
+.servicesBox3:hover h3,
+.servicesBox3:hover p,
+.servicesBox4:hover h3,
+.servicesBox4:hover p {
+  color: #fff;
+}
+.servicesBox1 h3,
+.servicesBox2 h3,
+.servicesBox3 h3,
+.servicesBox4 h3 {
+  position: relative;
+  margin-bottom: 20px;
+}
+.servicesBox1 h3::before,
+.servicesBox2 h3::before,
+.servicesBox3 h3::before,
+.servicesBox4 h3::before {
+  position: absolute;
+  display: flex;
+  content: "";
+  top: 110%;
+  left: 20px;
+  width: 50px;
+  height: 5px;
+  z-index: -1;
+  background-color: $ctg_primary_color;
+  border-radius: 10px;
+}
+.servicesBox1 h3::after,
+.servicesBox2 h3::after,
+.servicesBox3 h3::after,
+.servicesBox4 h3::after {
+  position: absolute;
+  display: flex;
+  content: "";
+  top: 110%;
+  width: 15px;
+  height: 5px;
+  z-index: -1;
+
+  background-color: $ctg_primary_color;
+  border-radius: 10px;
+}
+.servicesBox1:hover h3::before,
+.servicesBox1:hover h3::after,
+.servicesBox2:hover h3::before,
+.servicesBox2:hover h3::after,
+.servicesBox3:hover h3::before,
+.servicesBox3:hover h3::after,
+.servicesBox4:hover h3::before,
+.servicesBox4:hover h3::after {
+  background-color: #fff;
+  z-index: 1;
+}

@@ -1,0 +1,90 @@
+@use "../abstracts/variable" as *;
+
+.top_bar {
+  height: 25px;
+  width: 100%;
+}
+.navbar {
+  --bs-navbar-toggler-border-color: unset;
+
+  .logo_container {
+    position: relative;
+
+    & .logo_back {
+      z-index: -1;
+      position: absolute;
+      top: -50%;
+      bottom: 0;
+      width: 100%;
+      height: 130px;
+      background: #fff;
+      padding-top: 50px;
+      border-bottom-left-radius: 50%;
+      border-bottom-right-radius: 50%;
+    }
+
+    & .outer_logo img {
+      width: 90px !important;
+    }
+  }
+
+  .nav-link {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fff;
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 10px;
+      border: 1px solid $ctg_primary_color;
+      right: -2px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+    &.active {
+      color: #fff;
+    }
+
+    &.active.nav-link::after {
+      content: "";
+      position: absolute;
+      top: 10px;
+      border: 1px solid $ctg_primary_color;
+      right: -2px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: $ctg_primary_color;
+    }
+  }
+  .contactBtn {
+    font-weight: 600;
+    font-size: 1.125rem;
+    color: #fff;
+    transition: $transition;
+  }
+}
+:not(.btn-check) + .btn:active:focus-visible {
+  box-shadow: none;
+}
+.navbar-toggler:focus {
+  text-decoration: none;
+  outline: 0;
+  box-shadow: none;
+}
+.nav_right {
+  .nav_link_container {
+    display: block;
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 50%;
+    float: right;
+    position: relative !important;
+
+    height: 80px;
+    z-index: 1000;
+  }
+}

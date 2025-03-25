@@ -1,0 +1,14 @@
+@use "./typography" as *;
+
+$primary_font: "Nunito", sans-serif;
+$title_font: "Syne", sans-serif;
+$ctg_primary_color: #ff6700;
+$ctg_secondary_color: #2f2f2f;
+$ctg_bg_color: #161523;
+$ctg_body_bg_color: #161523;
+$box_shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px,
+  rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+$transition: 0.3s ease-in-out;
+$title_font2: "DM Serif Display", serif;
+
+// box-shadow:

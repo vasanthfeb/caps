@@ -1,0 +1,32 @@
+@use "../abstracts/variable" as *;
+.smallHeading {
+  position: relative;
+  font-weight: 600;
+  color: darkgrey;
+  &::after {
+    position: absolute;
+    width: 55px;
+    height: 2px;
+    background-color: $ctg_primary_color;
+    top: 50%;
+    content: "";
+    margin-left: 10px;
+  }
+}
+.bigHeading {
+  font-family: $title_font2;
+}
+.breadcrumb-bg {
+  padding: 10px;
+  background: linear-gradient(
+      45deg,
+      rgba($ctg_body_bg_color, 1),
+      rgba($ctg_body_bg_color, 0.9)
+    ),
+    url("/assets/img/click_to_gain_breadcrumb_img.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.breadcrumb-active {
+  color: $ctg_primary_color;
+}

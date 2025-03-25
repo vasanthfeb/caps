@@ -1,0 +1,45 @@
+@use "../abstracts/variable" as *;
+
+.footer {
+  background: linear-gradient(
+      rgba($ctg_body_bg_color, 0.3),
+      rgba($ctg_body_bg_color, 0.9)
+    ),
+    url("/assets/img/click_to_gain_world_map.png");
+  background-position: center center;
+  &Div ul li {
+    // list-style: none;
+    margin-top: 10px;
+  }
+  &Div-title {
+    position: relative;
+    &::before {
+      position: absolute;
+      display: flex;
+      content: "";
+      top: 110%;
+      left: 20px;
+      width: 50px;
+      height: 5px;
+      z-index: 1;
+      background-color: $ctg_primary_color;
+      border-radius: 10px;
+    }
+    &::after {
+      position: absolute;
+      display: flex;
+      content: "";
+      top: 110%;
+      width: 15px;
+      height: 5px;
+      z-index: 1;
+
+      background-color: $ctg_primary_color;
+      border-radius: 10px;
+    }
+  }
+}
+
+.click_to_gain_logo {
+  width: 140px !important;
+}

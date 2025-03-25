@@ -1,0 +1,142 @@
+@use "../abstracts/variable" as *;
+
+//min-wdith
+//1200
+@media only screen and (min-width: 1200px) {
+  .container {
+    max-width: 1250px;
+  }
+}
+
+//576
+@media only screen and (max-width: 768px) {
+  .clickToGainBtn {
+    width: 100%;
+  }
+  .servicesBox1 {
+    .servicesBoxImg {
+      & img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover;
+        border-top-left-radius: unset !important;
+        overflow: hidden;
+      }
+    }
+  }
+  .servicesBox2 {
+    .servicesBoxImg {
+      & img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover;
+        border-top-right-radius: unset !important;
+        overflow: hidden;
+      }
+    }
+  }
+  .servicesBox3 {
+    .servicesBoxImg {
+      & img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover;
+        border-bottom-left-radius: unset !important;
+        overflow: hidden;
+      }
+    }
+  }
+  .servicesBox4 {
+    .servicesBoxImg {
+      & img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover;
+        border-bottom-right-radius: unset !important;
+        overflow: hidden;
+      }
+    }
+  }
+
+  #newsletterForm {
+    width: 100% !important;
+    height: 60px;
+    color: $ctg_secondary_color;
+    font-weight: 700;
+
+    &::placeholder {
+      font-size: 1rem;
+      font-weight: 700 !important;
+      color: $ctg_secondary_color;
+    }
+  }
+}
+
+//992 tab
+@media (max-width: 992px) {
+  .offcanvas {
+    width: 300px !important;
+  }
+  .offcanvas-body {
+    overflow-y: unset;
+  }
+  .offcanvas-start-lg {
+    top: 0;
+    left: 0;
+    border-right: 1px solid rgba(0, 0, 0, 0.2);
+    transform: translateX(-100%);
+  }
+  .nav-link {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: $ctg_secondary_color !important;
+
+    &:hover {
+      border-bottom: unset !important;
+    }
+    &.active {
+      color: $ctg_primary_color !important;
+      border-bottom: unset !important;
+    }
+  }
+  .nav_right {
+    .nav_link_container {
+      display: flex;
+      flex-direction: column;
+      margin-top: auto;
+      margin-bottom: auto;
+      width: 100%;
+      float: left !important;
+      position: relative !important;
+      background: none !important;
+      height: 80px;
+      z-index: 1000;
+
+      &::before {
+        content: "";
+        position: unset !important;
+        background: unset !important ;
+        top: unset !important;
+        bottom: unset !important;
+        z-index: unset !important;
+        left: unset !important;
+        width: unset !important;
+        height: unset !important;
+        transform: unset !important;
+      }
+
+      &::after {
+        content: unset !important;
+        position: unset !important;
+        background: unset !important;
+        top: unset !important;
+        bottom: unset !important;
+        z-index: unset !important;
+        right: unset !important;
+        width: unset !important;
+        height: unset !important;
+        transform: unset !important;
+      }
+    }
+  }
+}
